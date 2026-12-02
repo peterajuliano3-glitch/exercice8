@@ -1,0 +1,11 @@
+<?php
+require_once 'header.php';
+?>
+
+<h1>À propos</h1>
+
+<p>Voici la page qui présente mon site web.</p>
+
+<?php
+require_once 'footer.php';
+?>
